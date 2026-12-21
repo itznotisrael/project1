@@ -1,38 +1,47 @@
-# MEDP33100 - Project 1 Interactive Storytelling
+# The Quest for the Holy Snack
 
 ## Live Demo
 
-- Include a link to the live version of the project hosted on GitHub Pages.
+    - https://itznotisrael.github.io/project1/.
 
 ## Project Overview
 
-- Briefly describe the purpose of the project.
-- Explain the story you are telling through the webpage and the key interactive elements.
+    - The Quest for the Holy Snack is a creative web experience centered around interactive storytelling and user-directed navigation.
 
-## Figma Design
+    - Users begin their adventure on a landing page and choose between three different paths: Moldy Leftovers, Forgotten Drawer, and Mystery Takeout. Each path introduces its own narrative, visual presentation, and subsequent decisions.
 
-- Provide a link to the Figma design of the webpage.
+    - The project explores how traditional web technologies can be used to create an engaging experience that combines storytelling, visual design, animation, and user interaction.
 
 ## Features
 
-- List the key features of the project, including:
-    - **Animations**: Describe the animations you implemented (e.g., CSS transitions, GSAP effects).
-    - **Sound Effects**: Specify where sound effects are used and how they enhance the user experience.
-    - **User-triggered Events**: Explain how users interact with the page (e.g., clicking, scrolling, hovering) and how the page responds.
-    - **Responsive Design**: Explain how the design adapts to different devices (e.g., desktop, tablet, mobile).
+    - List the key features of the project, including:
+        - **Three Interactive Story Paths**: Choose between Moldy Leftovers, Forgotten Drawer, and Mystery Takeout.
+        - **Choice-Based Navigations**: Navigate between individual story pages through clickable decisions.
+        - **Narrative Content**: Each path introduces its own descriptive scenario and progression.
+        - **GSAP Animations**: Animated headings, images, and interactive choice elements.
+        - **Visual Storytelling**: Custom imagery and page-specific presentation reinforce the atmosphere of each narrative.
+        - **Multi-Page Structure**: Separate HTML pages organize the landing page, story paths, and their respective outcomes.
 
 ## Technologies Used
 
 - List the technologies and tools used in the project:
-    - **Languages**: HTML, CSS, JavaScript
-    - **Libraries**: (e.g., GSAP for animations)
-    - **Other**: GitHub Pages for hosting, Figma for design
-
-## Credits
-
-- List any third-party assets used in the project (e.g., sound effects, images, fonts) and provide proper attribution.
-- Acknowledge any resources, tutorials, or references you used to help complete the project.
+    - **Languages**: 
+        - HTML(Page structure and narrative content)
+        - CSS(Layout, styling, transitions, and visual presentation)
+        - JavaScript(nteractive behavior and animation initialization)
+    - **Libraries**:
+        - GSAP(Entrance animations and motion effects)
+    - **Other**:
+        - GitHub Pages(Website deployment and hosting)
 
 ## Future Enhancements
 
-- List any features you would’ve liked to add if given more time
+    - Introduce more branching decisions and alternative endings.
+
+    - Add persistent story progression using browser storage.
+
+    - Improve keyboard accessibility and navigation.
+
+    - Expand responsive layouts and mobile interactions.
+
+    - Add sound effects and optional background audio.
