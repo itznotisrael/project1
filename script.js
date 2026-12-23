@@ -80,9 +80,34 @@ function animation(){
         opacity: 0,
         scale: 0.8,
         duration: 2,
-        delay: 1,
+        delay: 2.6,
         ease: "power2.out"
+        /*           
+            duration: 1,
+            opacity: 1,
+            delay: 0.5,
+            stagger: 0.2, // stagger in from the left with a 0.2 second gap in between animations
+            y: -10,
+            ease: "sine.out" 
+        */
     });
+
+    gsap.from("#subtitle2", {
+        scale: 0.8,
+        opacity: 0,
+        duration: 1,
+        ease: "back.in(1.5)",
+        delay: 0.5,
+        onComplete: function(){gsap.to('#suboptions',{
+            duration: 1,
+            opacity: 1,
+            delay: 0.3,
+            stagger: 0.2, // stagger in from the left with a 0.2 second gap in between animations
+            y: -10,
+            ease: "sine.out"
+        })}
+    });
+
 
 }
 

@@ -141,7 +141,7 @@
     .fade-in {
     opacity: 0;
     transform: translateY(20px);
-    animation: fadeIn1 20.0s ease-out forwards;
+    animation: fadeIn1 10.0s ease-out forwards;
     }
 
     @keyframes fadeIn {
@@ -411,7 +411,7 @@
         }
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 400px) {
         body {
             padding: 10px;
         }
